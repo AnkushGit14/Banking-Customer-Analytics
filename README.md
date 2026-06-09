@@ -19,7 +19,7 @@
 
 ---
 
-## ðŸŽ¯ Business Problem
+## 🎯 Business Problem
 
 > **A mid-size bank is struggling with customer retention and low product adoption rates.** Management needs data-driven answers to three critical questions:
 > 1. *"Who are our most valuable customers, and what defines them?"*
@@ -30,7 +30,7 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 
 ---
 
-## ðŸ“Š Key Findings at a Glance
+## 📊 Key Findings at a Glance
 
 | Metric | Value |
 |--------|-------|
@@ -43,7 +43,7 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 
 ---
 
-## ðŸ” Analysis Deep-Dive
+## 🔍 Analysis Deep-Dive
 
 ### 1. Customer Demographics
 
@@ -53,9 +53,9 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 
 **Key Insights:**
 - Customer base is **evenly distributed** across age groups (18-65+), indicating a mature, diversified portfolio
-- **Mid-income segment (100K-300K)** forms the largest customer group â€” primary target for product upsells
+- **Mid-income segment (100K-300K)** forms the largest customer group - primary target for product upsells
 - **Jade loyalty tier** has the highest count, suggesting most customers are in the **entry-level tier** with room for progression
-- 36 nationalities served â€” **American, Canadian, and Australian** customers dominate the base
+- 36 nationalities served - **American, Canadian, and Australian** customers dominate the base
 
 ### 2. Financial Behavior
 
@@ -64,9 +64,9 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 </p>
 
 **Key Insights:**
-- **Strong positive correlation** between savings and checking accounts â€” customers who save also maintain active checking
-- **High-income customers don't always have the highest deposits** â€” opportunity to engage under-deposited HNWIs
-- Significant **deposit variance within each income band** â€” behavioral factors matter more than income alone
+- **Strong positive correlation** between savings and checking accounts - customers who save also maintain active checking
+- **High-income customers don't always have the highest deposits** - opportunity to engage under-deposited HNWIs
+- Significant **deposit variance within each income band** - behavioral factors matter more than income alone
 - **Platinum loyalty tier** customers have 2.5x higher average deposits than Jade tier
 
 ### 3. Feature Correlations
@@ -76,10 +76,10 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 </p>
 
 **Key Insights:**
-- **Bank Deposits â†” Savings (strongest positive)**: These products are complementary, not competitive
-- **Credit Cards â†” Credit Card Balance (obvious but confirmed)**: More cards = more balance â€” monitor for risk
-- **Age shows weak correlation with most financial metrics** â€” age-based marketing assumptions may be flawed
-- **Risk Weighting has minimal correlation with income** â€” high earners can also be high risk
+- **Bank Deposits  → ” Savings (strongest positive)**: These products are complementary, not competitive
+- **Credit Cards  → ” Credit Card Balance (obvious but confirmed)**: More cards = more balance - monitor for risk
+- **Age shows weak correlation with most financial metrics** - age-based marketing assumptions may be flawed
+- **Risk Weighting has minimal correlation with income** - high earners can also be high risk
 
 ### 4. Risk Assessment
 
@@ -89,8 +89,8 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 
 **Key Insights:**
 - Risk levels are **roughly uniformly distributed** (1-5) across the customer base
-- **Higher risk customers tend to have slightly higher bank loans** â€” expected but quantifiable
-- Income doesn't predict risk â€” **risk management models should focus on behavioral signals**, not demographics
+- **Higher risk customers tend to have slightly higher bank loans** - expected but quantifiable
+- Income doesn't predict risk - **risk management models should focus on behavioral signals**, not demographics
 - The 30-44 age group has the **highest concentration of high-risk customers**
 
 ### 5. Product Adoption & Cross-Sell
@@ -100,10 +100,10 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 </p>
 
 **Key Insights:**
-- **Nearly 100% adoption** for credit cards, loans, and savings â€” core products are well-penetrated
-- **Foreign Currency & Business Lending** have **near-universal adoption** too â€” may need deeper product-level analysis
-- A significant number of customers hold **all 4 products** â€” these are the most engaged and should be treated as VIPs
-- Single-product customers represent the **#1 cross-sell priority** â€” focus retention efforts here
+- **Nearly 100% adoption** for credit cards, loans, and savings - core products are well-penetrated
+- **Foreign Currency & Business Lending** have **near-universal adoption** too - may need deeper product-level analysis
+- A significant number of customers hold **all 4 products** - these are the most engaged and should be treated as VIPs
+- Single-product customers represent the **#1 cross-sell priority** - focus retention efforts here
 
 ### 6. Customer Acquisition Trends
 
@@ -113,30 +113,30 @@ This project analyzes **3,000 customers across 25 dimensions** to generate actio
 
 **Key Insights:**
 - Customer acquisition has been **relatively stable** across years in the dataset
-- The **average income of new cohorts** fluctuates â€” recent cohorts may have different financial profiles
+- The **average income of new cohorts** fluctuates - recent cohorts may have different financial profiles
 - Year-over-year analysis helps the marketing team **evaluate campaign effectiveness** historically
 
 ---
 
-## ðŸ’¡ Business Recommendations
+## 💡¡ Business Recommendations
 
 Based on this analysis, I recommend the following actions:
 
 ### For the Retention Team:
-1. **Implement a Loyalty Tier Acceleration Program** â€” Middle-tier customers (Silver/Gold) show highest engagement; fast-track them to reduce churn
+1. **Implement a Loyalty Tier Acceleration Program** - Middle-tier customers (Silver/Gold) show highest engagement; fast-track them to reduce churn
 2. **Flag single-product customers** for proactive outreach before they become inactive
 
 ### For the Sales Team:
-3. **Target mid-income customers with bundled product offers** â€” they form the largest segment with room for product adoption growth
-4. **Create HNW-specific deposit campaigns** â€” high-income customers are under-depositing relative to their capacity
+3. **Target mid-income customers with bundled product offers** - they form the largest segment with room for product adoption growth
+4. **Create HNW-specific deposit campaigns** - high-income customers are under-depositing relative to their capacity
 
 ### For the Risk Team:
-5. **Decouple risk models from demographic assumptions** â€” income and age are poor predictors of risk in this dataset
+5. **Decouple risk models from demographic assumptions** - income and age are poor predictors of risk in this dataset
 6. **Implement behavioral scoring** using product usage patterns, transaction frequency, and deposit volatility
 
 ---
 
-## ðŸ› ï¸ Technical Stack
+## 🛠️ Technical Stack
 
 | Category | Tools |
 |----------|-------|
@@ -149,41 +149,41 @@ Based on this analysis, I recommend the following actions:
 
 ---
 
-## ðŸ“ Project Structure
+## 📁 Project Structure
 
 ```
 Banking-Customer-Analytics/
-â”‚
-â”œâ”€â”€ data/
-â”‚   â””â”€â”€ Banking.csv                      # Raw dataset (3,000 records Ã— 25 features)
-â”‚
-â”œâ”€â”€ notebooks/
-â”‚   â”œâ”€â”€ banking_eda.py                   # Complete EDA with visualizations
-â”‚   â””â”€â”€ generate_charts.py              # Chart generation script
-â”‚
-â”œâ”€â”€ sql/
-â”‚   â””â”€â”€ banking_analysis.sql            # 10 business-focused SQL queries
-â”‚
-â”œâ”€â”€ images/
-â”‚   â”œâ”€â”€ 01_demographics_overview.png    # Customer demographics
-â”‚   â”œâ”€â”€ 02_financial_analysis.png       # Financial behavior charts
-â”‚   â”œâ”€â”€ 03_correlation_heatmap.png      # Feature correlations
-â”‚   â”œâ”€â”€ 04_risk_analysis.png            # Risk assessment
-â”‚   â”œâ”€â”€ 05_product_analysis.png         # Product adoption rates
-â”‚   â””â”€â”€ 06_acquisition_trends.png       # Customer acquisition timeline
-â”‚
-â”œâ”€â”€ reports/
-â”‚   â””â”€â”€ (Power BI dashboard â€” link below)
-â”‚
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
+│‚
+├── data/
+│‚   └── Banking.csv                      # Raw dataset (3,000 records x 25 features)
+│‚
+├── notebooks/
+│‚   ├── banking_eda.py                   # Complete EDA with visualizations
+│‚   └── generate_charts.py              # Chart generation script
+│‚
+├── sql/
+│‚   └── banking_analysis.sql            # 10 business-focused SQL queries
+│‚
+├── images/
+│‚   ├── 01_demographics_overview.png    # Customer demographics
+│‚   ├── 02_financial_analysis.png       # Financial behavior charts
+│‚   ├── 03_correlation_heatmap.png      # Feature correlations
+│‚   ├── 04_risk_analysis.png            # Risk assessment
+│‚   ├── 05_product_analysis.png         # Product adoption rates
+│‚   └── 06_acquisition_trends.png       # Customer acquisition timeline
+│‚
+├── reports/
+│‚   └── (Power BI dashboard - link below)
+│‚
+├── .gitignore
+├── requirements.txt
+├── LICENSE
+└── README.md
 ```
 
 ---
 
-## ðŸ—„ï¸ SQL Analysis Highlights
+## 🗃️ SQL Analysis Highlights
 
 The [`sql/banking_analysis.sql`](sql/banking_analysis.sql) file contains **10 business-focused queries** covering:
 
@@ -207,7 +207,7 @@ LIMIT 20;
 |---|-------------|-------------------|
 | 1 | Data Quality Check | `COUNT`, `SUM`, `CASE`, NULLs |
 | 2 | Income Segmentation | `CASE`, `GROUP BY`, Aggregates |
-| 3 | Loyalty Ã— Income Cross-Tab | Multi-column `GROUP BY` |
+| 3 | Loyalty x Income Cross-Tab | Multi-column `GROUP BY` |
 | 4 | Loyalty Tier Profiling | `AVG`, `COUNT`, `ORDER BY` |
 | 5 | High-Value Customer Profiling | Subquery, `HAVING`, `LIMIT OFFSET` |
 | 6 | Risk Distribution | `GROUP BY`, Percentage Calculation |
@@ -218,7 +218,7 @@ LIMIT 20;
 
 ---
 
-## ðŸš€ Getting Started
+## 🚀 Getting Started
 
 ```bash
 # Clone the repository
@@ -242,7 +242,7 @@ sqlite3 banking.db < sql/banking_analysis.sql
 
 ---
 
-## ðŸ“Š Power BI Dashboard
+## 📊 Power BI Dashboard
 
 > *Dashboard link will be added after deployment*
 
@@ -250,16 +250,16 @@ sqlite3 banking.db < sql/banking_analysis.sql
 
 ---
 
-## ðŸ“ Dataset Source
+## 📂 Dataset Source
 
 - **Source**: Synthetic banking customer dataset
 - **Records**: 3,000 customers
 - **Features**: 25 columns covering demographics, financial products, risk metrics, and loyalty classification
-- **Quality**: Zero missing values, zero duplicates â€” clean dataset suitable for production analysis
+- **Quality**: Zero missing values, zero duplicates - clean dataset suitable for production analysis
 
 ---
 
-## ðŸ‘¨â€ðŸ’» Author
+## 👨‍💻 Author
 
 **Ankush Kumar Jaiswal**  
 NIT Raipur | Data Analyst
@@ -270,6 +270,6 @@ NIT Raipur | Data Analyst
 
 ---
 
-## ðŸ“„ License
+## 📄 License
 
-This project is licensed under the MIT License â€” see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
